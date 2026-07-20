@@ -1,0 +1,14 @@
+datasets
+transformers
+accelerate
+scikit-learn
+xgboost
+shap
+sentencepiece
+sacremoses
+tqdm
+matplotlib
+pandas
+numpy
+scipy
+torch

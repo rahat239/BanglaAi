@@ -1,0 +1,4 @@
+accuracy,precision,recall,f1,auroc,model,eval_set
+0.7166666666666667,0.8513513513513513,0.525,0.6494845360824743,0.8212847222222223,BanglaBERT-base,"same-generator (qwen, held-out)"
+0.6875,0.835820895522388,0.4666666666666667,0.5989304812834224,0.8282291666666667,BanglaBERT-base,"cross-generator (nllb_backtranslate, unseen)"
+0.6791666666666667,0.8307692307692308,0.45,0.5837837837837838,0.8213194444444445,BanglaBERT-base,"cross-generator (nllb_hindi_backtranslate, unseen)"
